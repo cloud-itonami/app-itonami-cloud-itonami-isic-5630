@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-563-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic5630",
+  "ontologySha256": "9075274d609de1566136b9ca8ee1e7fdba3603603ab4d6a39eefdb355a4107ea",
+  "ontologyMetadataSha256": "f62561fe2ac8905d94d4f366ae10f21348de1ffcbf0e12cdd1a7a81913bafa24",
+  "sdkTreeSha256": "92ef719038e034f713557fa68b9f5c97c0f9e93ee29107a3876b41836ef9fd28",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "4d81f1d442080a4c53962c481c85bfda4a9eb1e30685b2d0427644c2b56508b9"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "d32336befd0b0d92da9a6b95a801b62d13ce66a938826f52811935a3a4fa5c7f"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "1f72d864a184c24b7a951c0a513037bd1abf05cd9a8f81b12c893018b6bd75af"
+    },
+    {
+      "path": "sdk/ontology/actions/coordinateSupplyOrder.ts",
+      "sha256": "60fe0557afd5a87f3ae55746010955d3f30d466c9f24bc558c84b2899d08e3a5"
+    },
+    {
+      "path": "sdk/ontology/actions/flagGuestSafetyConcern.ts",
+      "sha256": "07e12885a98e89415a70c458f1df05dac74dbcf36ee05e9a8c471ed4fc9324a2"
+    },
+    {
+      "path": "sdk/ontology/actions/logServiceRecord.ts",
+      "sha256": "f250627ad6b0f8ec44c41b70965883fdeaf1cc380cc53cc3e96f0d96526e8b33"
+    },
+    {
+      "path": "sdk/ontology/actions/registerServingVenue.ts",
+      "sha256": "6afcc481333111a4122215b6e058cf5d42edd9073ec60b5159edebc76c893e81"
+    },
+    {
+      "path": "sdk/ontology/actions/renderGovernorDecision.ts",
+      "sha256": "b095792f7b9c5fc9c4cb762deac4656d03bec06220132867e545a8316a1748ae"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleStaffingOperation.ts",
+      "sha256": "e6af417329b1bbb76b6d0a9a67308c18e90e5a442fe4d4a44e3459990a5048c3"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "d90135753618edc65b3dbf1369b71c3fcd73ab211a384eed92ab673184c38c2d"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "747db3b6585368f86a64810aa8c2b7187065315439f03fe8bb045914a58cc695"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorDecision.ts",
+      "sha256": "05b822d63cf952a499ae4b0cc4994a513e89257df513d73e5d3562faeae0854a"
+    },
+    {
+      "path": "sdk/ontology/objects/GuestSafetyConcern.ts",
+      "sha256": "3cf4367293d9dc1329686a8a68ecc31b0a3f0827221e7a6288775e30e2e2fd4a"
+    },
+    {
+      "path": "sdk/ontology/objects/ServiceProposal.ts",
+      "sha256": "6c2ef447087c053c0b9f322a9251086fea7599fd190ca65b2bf2c01ed7b52ad7"
+    },
+    {
+      "path": "sdk/ontology/objects/ServingVenue.ts",
+      "sha256": "7d4728b10ed51204d742a4727c3d8498fcb437cc11c803de8511bee80aef0b48"
+    },
+    {
+      "path": "sdk/ontology/objects/StaffingOperation.ts",
+      "sha256": "cb7f05049006baf23454620424bbfabc3c9fc8b0c74f258a35661521fdfd38d5"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyOrder.ts",
+      "sha256": "fefd3d224eea747b0cd146984d1bb77957b4290ea5d81a5b6a8bfdac6db7c3b2"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}

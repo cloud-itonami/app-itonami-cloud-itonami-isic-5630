@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { ServingVenue } from './ServingVenue.js';
+import type { Isic5630SchemeEntry } from './Isic5630SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,31 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace GuestSafetyConcern {
+export namespace Isic5630Receipt {
   export type PropertyKeys =
-    | 'concernType'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'reportedAt'
-    | 'requiresImmediateHold'
-    | 'severityLevel'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly venue: $SingleLinkAccessor<ServingVenue>;
+    readonly schemeEntry: $SingleLinkAccessor<Isic5630SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'ConcernType'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly concernType: $PropType['string'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -55,12 +58,6 @@ export namespace GuestSafetyConcern {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'];
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -73,21 +70,39 @@ export namespace GuestSafetyConcern {
     /**
      *   property status: active
      *
-     *   display name: 'ReportedAt'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly reportedAt: $PropType['timestamp'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RequiresImmediateHold'
+     *   display name: 'ReceiptId'
      */
-    readonly requiresImmediateHold: $PropType['boolean'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'SeverityLevel'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly severityLevel: $PropType['integer'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'RootCid'
+     */
+    readonly rootCid: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'SchemeEntryId'
+     */
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -100,38 +115,44 @@ export namespace GuestSafetyConcern {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<GuestSafetyConcern, GuestSafetyConcern.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic5630Receipt, Isic5630Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof GuestSafetyConcern.Props = keyof GuestSafetyConcern.Props,
-  > = $Osdk.Instance<GuestSafetyConcern, OPTIONS, K>;
+    K extends keyof Isic5630Receipt.Props = keyof Isic5630Receipt.Props,
+  > = $Osdk.Instance<Isic5630Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof GuestSafetyConcern.Props = keyof GuestSafetyConcern.Props,
+    K extends keyof Isic5630Receipt.Props = keyof Isic5630Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface GuestSafetyConcern extends $ObjectTypeDefinition {
+export interface Isic5630Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'GuestSafetyConcern';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isic5630Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: GuestSafetyConcern.ObjectSet;
-    props: GuestSafetyConcern.Props;
-    linksType: GuestSafetyConcern.Links;
-    strictProps: GuestSafetyConcern.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'GuestSafetyConcern';
-    description: 'A flagged concern regarding over-service, underage-attempt, or altercation at a serving venue; always escalates through the Governor pipeline.';
-    displayName: 'Guest Safety Concern';
+    objectSet: Isic5630Receipt.ObjectSet;
+    props: Isic5630Receipt.Props;
+    linksType: Isic5630Receipt.Links;
+    strictProps: Isic5630Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic5630Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-5630.';
+    displayName: 'ISIC-5630 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -139,24 +160,24 @@ export interface GuestSafetyConcern extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      venue: $ObjectMetadata.Link<ServingVenue, false>;
+      schemeEntry: $ObjectMetadata.Link<Isic5630SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'ConcernType'
+       *   display name: 'CanonicalTargetId'
        */
-      concernType: $PropertyDef<'string', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -172,12 +193,6 @@ export interface GuestSafetyConcern extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -190,21 +205,39 @@ export interface GuestSafetyConcern extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'ReportedAt'
+       *   display name: 'OntologyVerificationState'
        */
-      reportedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RequiresImmediateHold'
+       *   display name: 'ReceiptId'
        */
-      requiresImmediateHold: $PropertyDef<'boolean', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'SeverityLevel'
+       *   display name: 'RepositoryAnchorId'
        */
-      severityLevel: $PropertyDef<'integer', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'RootCid'
+       */
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'SchemeEntryId'
+       */
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -217,22 +250,28 @@ export interface GuestSafetyConcern extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.GuestSafetyConcern';
+    rid: 'ri.Isic5630Receipt';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const GuestSafetyConcern = {
+export const Isic5630Receipt = {
   type: 'object',
-  apiName: 'GuestSafetyConcern',
+  apiName: 'Isic5630Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.GuestSafetyConcern',
+    rid: 'ri.Isic5630Receipt',
   },
-} satisfies GuestSafetyConcern & { internalDoNotUseMetadata: { rid: string } } as GuestSafetyConcern;
+} satisfies Isic5630Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic5630Receipt;
